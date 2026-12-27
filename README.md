@@ -40,7 +40,7 @@ curl -f http://localhost/api/health
 
 Open **http://localhost**. MongoDB data is persisted in the `mongo-data` named volume. Stop without deleting the database using `docker compose down`. **Never use `docker compose down -v`** unless you intend to delete the database.
 
-Note: The original ZIP has no `package-lock.json`. For repeatable CI, after `npm install` succeeds, **commit the generated `backend/package-lock.json` and `frontend/package-lock.json`**. The included workflow uses `npm install` so it works with the original ZIP; you can upgrade to `npm ci` after committing lockfiles.
+Note: The original ZIP has no ``. For repeatable CI, after `npm install` succeeds, **commit the generated `backend/package-lock.json` and `frontend/package-lock.json`**. The included workflow uses `npm install` so it works with the original ZIP; you can upgrade to `npm ci` after committing lockfiles.
 
 ## 3 — Create Docker Hub token
 
@@ -202,3 +202,5 @@ npm test
 ```
 
 Expected: 4 passing tests, 0 failures, and the shell prompt returns automatically. If you see `Connected to MongoDB` during `npm test`, check that `tests/api.test.js` imports `../src/app.js`, not `../src/server.js`. The production Docker command remains `node src/server.js`.
+
+note : this is a practice web application 

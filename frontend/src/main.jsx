@@ -20,7 +20,7 @@ import {
 import "./styles.css";
 
 const API_BASE = "/api";
-const categories = ["Food", "Transport", "Shopping", "Bills", "Education", "Health", "Travel", "Other"];
+const categories = ["Foodd", "Transport", "Shopping", "Bills", "Education", "Health", "Travel", "Other"];
 
 function today() {
   return new Date().toISOString().slice(0, 10);
